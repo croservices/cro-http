@@ -119,7 +119,11 @@ class Cro::HTTP::Client::Policy::Timeout does Cro::Policy::Timeout[%(
 #| for multiple requests, as well as allowing configuration of common properties of
 #| many requests at construction time.
 class Cro::HTTP::Client {
-    my class PipelineClosedBeforeHeaders is Exception { }
+    my class PipelineClosedBeforeHeaders is Exception {
+        method message() {
+            "Connection closed before response headers were received"
+        }
+    }
     my class Pipeline {
         has Bool $.secure;
         has Str $.host;
