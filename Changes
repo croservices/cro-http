@@ -1,5 +1,8 @@
 Revision history for Cro::HTTP
 
+{{NEXT}}
+    - Replace deprecated .perl with .raku
+
 0.8.13
     - fix unbounded memory growth with $connection-state.early-responses.done;
 

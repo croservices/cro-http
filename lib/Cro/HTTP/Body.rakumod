@@ -34,8 +34,8 @@ class WWWFormUrlEncoded does Associative {
         self.^name ~ '(' ~ self.list.map({.key ~ '=｢' ~ .value ~ '｣'}).join(',') ~ ')'
     }
 
-    method perl() {
-        self.^name ~ '.new(:pairs[' ~ self.list.perl ~ '])'
+    method raku() {
+        self.^name ~ '.new(:pairs[' ~ self.list.raku ~ '])'
     }
 
     method hash() {

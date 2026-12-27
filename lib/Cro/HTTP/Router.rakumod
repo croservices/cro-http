@@ -1254,7 +1254,7 @@ module Cro::HTTP::Router {
         && .produces ~~ Cro::HTTP::Request {
             $*CRO-ROUTE-SET.add-before($_)
         } else {
-            die "before middleware must consume and produce Cro::HTTP::Request, got ({.consumes.perl}) and ({.produces.perl}) instead";
+            die "before middleware must consume and produce Cro::HTTP::Request, got ({.consumes.raku}) and ({.produces.raku}) instead";
         }
     }
 
@@ -1282,7 +1282,7 @@ module Cro::HTTP::Router {
         && .produces ~~ Cro::HTTP::Response {
             $*CRO-ROUTE-SET.add-after($_)
         } else {
-            die "after middleware must consume and produce Cro::HTTP::Response, got ({.consumes.perl}) and ({.produces.perl}) instead";
+            die "after middleware must consume and produce Cro::HTTP::Response, got ({.consumes.raku}) and ({.produces.raku}) instead";
         }
     }
 
@@ -1302,7 +1302,7 @@ module Cro::HTTP::Router {
         && .produces ~~ Cro::HTTP::Request {
             $*CRO-ROUTE-SET.add-before-matched($_)
         } else {
-            die "before-matched middleware must consume and produce Cro::HTTP::Request, got ({.consumes.perl}) and ({.produces.perl}) instead";
+            die "before-matched middleware must consume and produce Cro::HTTP::Request, got ({.consumes.raku}) and ({.produces.raku}) instead";
         }
     }
 
@@ -1332,7 +1332,7 @@ module Cro::HTTP::Router {
         && .produces ~~ Cro::HTTP::Response {
             $*CRO-ROUTE-SET.add-after-matched($_)
         } else {
-            die "after-matched middleware must consume and produce Cro::HTTP::Response, got ({.consumes.perl}) and ({.produces.perl}) instead";
+            die "after-matched middleware must consume and produce Cro::HTTP::Response, got ({.consumes.raku}) and ({.produces.raku}) instead";
         }
     }
 
